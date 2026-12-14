@@ -1,0 +1,17 @@
+from google import genai
+from dotenv import load_dotenv
+
+# ai starter code brought by google
+
+load_dotenv()
+client = genai.Client()
+
+response = client.models.generate_content(
+    model="gemini-3.5-flash-lite",
+    contents="Explain how AI works in a few words",
+
+)
+
+
+
+print(response.text)
