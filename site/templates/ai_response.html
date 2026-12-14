@@ -1,111 +1,21 @@
-```html
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Supy - Rochester Homeless Resources</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            background-color: #f4f4f9;
-        }
-        header {
-            background-color: #2c3e50;
-            color: white;
-            width: 100%;
-            text-align: center;
-            padding: 10px 0;
-        }
-        .map-container {
-            width: 80%;
-            max-width: 800px;
-            height: 400px;
-            margin: 20px 0;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-        iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-        }
-        .info-container {
-            width: 80%;
-            max-width: 800px;
-            background: white;
-            padding: 20px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-            margin-bottom: 30px;
-            border-radius: 5px;
-        }
-        h2 { color: #2c3e50; }
-        ul { padding-left: 20px; }
-        li { margin-bottom: 8px; }
-        a { color: #2980b9; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-    </style>
-</head>
-<body>
-
-    <header>
-        <h1>Hello, I'm Supy! Here are Rochester Resources for You.</h1>
-    </header>
-
-    <!-- Embedded Folium Map -->
-    <div class="map-container">
-        <iframe srcdoc="<!DOCTYPE html>
-<html>
-<head>
-    <meta http-equiv=&quot;content-type&quot; content=&quot;text/html; charset=UTF-8&quot; />
-    <script src=&quot;https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js&quot;></script>
-    <link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css&quot;/>
-    <style>
-        #map { position:absolute; top:0; bottom:0; right:0; left:0; }
-    </style>
-</head>
-<body>
-    <div id=&quot;map&quot;></div>
-    <script>
-        var map = L.map('map').setView([43.1566, -77.6088], 13);
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            maxZoom: 19,
-            attribution: '&copy; OpenStreetMap'
-        }).addTo(map);
-
-        // Masjid Tawfeeq of Rochester, Inc. (24 Hours)
-        L.marker([43.1610, -77.6050]).addTo(map)
-            .bindPopup('<b>Masjid Tawfeeq of Rochester, Inc.</b><br>15 Hudson Avenue<br>Hours: 24 Hours');
-
-        // Islamic Center of Rochester (ICR)
-        L.marker([43.1020, -77.6180]).addTo(map)
-            .bindPopup('<b>Islamic Center of Rochester (ICR)</b><br>727 Westfall Rd');
-    </script>
-</body>
-</html>"></iframe>
-    </div>
-
-    <!-- Helpful Information & Prayer Locations -->
-    <div class="info-container">
-        <h2>Assistance for Prayer & Shelter</h2>
-        <p>Assalamu Alaikum. Since you are looking for a place to pray, <strong>Masjid Tawfeeq</strong> (15 Hudson Ave) is open 24 hours. The <strong>Islamic Center of Rochester (ICR)</strong> at 727 Westfall Rd is another great option for prayer and community.</p>
-        <p>If you need overnight shelter or emergency assistance, please reach out to the resources and hotline numbers listed below:</p>
-        
-        <h3>Emergency & Support Links/Contacts:</h3>
-        <ul>
-            <li><a href="https://www.cityofrochester.gov/homelessness-resources-rochester" target="_blank">City of Rochester Homelessness Resources</a></li>
-            <li><strong>911</strong> - Emergency Services</li>
-            <li><strong>988</strong> - Crisis Hotline</li>
-            <li><strong>211</strong> - Information Services</li>
-            <li><strong>585-753-6044</strong> - Monroe County Department of Human Services</li>
-            <li><strong>585-546-3700</strong> - Housing Council Hotline</li>
-            <li><strong>585-271-7670</strong> - Youth and Young Adults Services</li>
-            <li><strong>585-222-SAFE (7233)</strong> - Domestic Violence Hotline</li>
-        </ul>
-    </div>
-
-</body>
-</html>
+```json
+{
+  "user_situation": "Catholic, homeless, looking for a place to pray",
+  "recommended_locations": [
+    {
+      "id": 23,
+      "name": "Blessed Sacrament",
+      "service": "religious_center",
+      "address": "534 Oxford Street",
+      "hours": "9:30am Mass",
+      "long": null,
+      "lat": null,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://southeastrochestercatholics.org/",
+      "description": "A Catholic parish in the Southeast Rochester Catholic Community offering Mass and a welcoming environment for prayer."
+    }
+  ],
+  "helpful_info": "Hi there! I'm Supy, your resource guide for Rochester, NY. Since you are looking for a Catholic space to pray, Blessed Sacrament is a great local parish. If you need immediate shelter or assistance in the meantime, please reach out to emergency resources like the Open Door Mission or House of Mercy listed in our database. Stay safe, and help is available!"
+}
 ```

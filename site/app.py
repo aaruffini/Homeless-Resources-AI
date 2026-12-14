@@ -4,6 +4,7 @@ import os
 from google import genai
 from dotenv import load_dotenv
 from supabase import create_client, Client
+import folium
 
 app = Flask(__name__)
 
@@ -35,7 +36,7 @@ if __name__ == "__main__":
     full_prompt = f" {info} {json.dumps(db_response.data)} "
 
 
-    user_input = "I practicse islam, im homeless and need a place to pray"
+    user_input = "I practicse catholicism, im homeless and need a place to pray"
 
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
