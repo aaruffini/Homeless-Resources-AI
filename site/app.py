@@ -29,12 +29,22 @@ if __name__ == "__main__":
     )
 
     gemini = genai.Client()
+    with open("prompt.txt") as prompt:
+        info = prompt.read()
+
+    full_prompt = f" {info} {json.dumps(db_response.data)} "
+
+
+    user_input = "I practicse islam, im homeless and need a place to pray"
 
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
-        contents=f"Here is data from my database:\n{json.dumps(db_response.data)}\n\nSummarize what is in here.",
 
+        contents= [full_prompt , user_input]
     )
-
     print(response.text)
+    with open("templates/ai_response.html", "w", encoding="utf-8") as file: # w to override, a to append
+        for i in response.text:
+            file.write(i)
+
     app.run(debug=False, port=5000)
