@@ -21,7 +21,7 @@ if __name__ == "__main__":
         os.environ["SUPABASE_URL"],
         os.environ["SUPABASE_KEY"],
     )
-
+    # read the supabase db
     db_response = (
         supabase.table("Places")
         .select("*")
