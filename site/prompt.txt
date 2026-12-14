@@ -8,3 +8,11 @@ create a json file with each locations information, then add 1 bit that will be 
 Write JSON as your response, if hours are null add 'Contact for hours'
 
 At the bottom of the screen provide helpful info
+
+DO NOT WRITE MARK DOWN ''' JSON JUST WRITE THE JSON!
+
+Return a JSON object with two keys:
+
+    "resources": a list of matching places from the database.
+
+    "supy_message": a short, helpful info message for the user based on their query (e.g., emergency reminders, next steps, or tips).

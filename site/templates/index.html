@@ -14,8 +14,12 @@
 
 <body>
    <h1>Welcome to the Rochester NY homelessness resources AI. Ask me a question and ill generate a map and report</h1>
-   <input type="search" id="site-search" name="q" />
-   <button>Search</button>
+    <!-- AI GENERATED -->
+   <form action="/search" method="POST">
+        <input type="search" id="site-search" name="q" placeholder="Ask a question..." required />
+        <button type="submit">Search</button>
+       
+    </form>
 
 
 </body>

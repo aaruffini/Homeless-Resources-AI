@@ -1,0 +1,96 @@
+{
+  "resources": [
+    {
+      "id": 3,
+      "name": "Open Door Mission - Community Resource Center",
+      "service": "emergency_shelter",
+      "address": "20 N Plymouth Ave",
+      "hours": "9am-5:00pm \nMon-Fri",
+      "long": -77.615759,
+      "lat": 43.1553455,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://opendoormission.com/",
+      "description": "Provides emergency shelter resources and community support services in downtown Rochester."
+    },
+    {
+      "id": 8,
+      "name": "Homeless & Housing",
+      "service": "emergency_shelter",
+      "address": "547 Joseph Avenue",
+      "hours": "24 Hours",
+      "long": -77.6077846,
+      "lat": 43.1741878,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf",
+      "description": "Offers around-the-clock emergency housing assistance and shelter resources."
+    },
+    {
+      "id": 6,
+      "name": "House of Mercy",
+      "service": "emergency_shelter",
+      "address": "285 Ormond Street",
+      "hours": "24 Hours",
+      "long": -77.6059818,
+      "lat": 43.1644033,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://houseofmercyrochester.org/",
+      "description": "A 24-hour emergency shelter offering a safe place to sleep and essential support services."
+    },
+    {
+      "id": 7,
+      "name": "Volunteers of America - Homeless Shelter",
+      "service": "emergency_shelter",
+      "address": "175 Ward Street",
+      "hours": "24 Hours",
+      "long": -77.6084164,
+      "lat": 43.1645612,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://www.voaupny.org/",
+      "description": "Provides round-the-clock shelter and housing stabilization services."
+    },
+    {
+      "id": 9,
+      "name": "Hearts for the Homeless",
+      "service": "emergency_shelter",
+      "address": "4255 East River Road",
+      "hours": "24 Hours",
+      "long": -77.6399564,
+      "lat": 43.1138867,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf",
+      "description": "Open 24 hours to provide emergency shelter options in the Rochester area."
+    },
+    {
+      "id": 51,
+      "name": "Eagle Star Housing",
+      "service": "emergency_shelter",
+      "address": "277 S Union Street, Spencerport, NY",
+      "hours": "24 Hours",
+      "long": -77.80267,
+      "lat": 43.18799,
+      "network": null,
+      "town": "Spencerport",
+      "website": "https://eaglestarhousing.com/",
+      "description": "Provides 24-hour emergency housing assistance just outside of Rochester."
+    },
+    {
+      "id": 52,
+      "name": "Family Promise of Greater Rochester",
+      "service": "emergency_shelter",
+      "address": "142 Webster Ave",
+      "hours": "9:00am-5:00pm Mon-Fri",
+      "long": -77.57943,
+      "lat": 43.16549,
+      "network": null,
+      "town": "Rochester",
+      "website": "https://www.fpgroc.org/",
+      "description": "Offers shelter and support services geared toward families experiencing homelessness."
+    }
+  ],
+  "supy_message": "If you need an immediate place to sleep tonight, please reach out to one of the 24-hour emergency shelters listed above, such as the House of Mercy or Volunteers of America. Stay safe, and remember you can always call ahead to check bed availability!"
+}
