@@ -3,14 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <title>IGME 384 Final</title>
+    <style>
+        body {
+            background-color: #f3f4f6;
+        }
+    </style>
+
 
 </head>
 
-<geolocation>
-  <button id="fallback">Use location</button>
-</geolocation>
 <p id="output"></p>
-
 
 <body>
    <h1>Welcome to the Rochester NY homelessness resources AI. Ask me a question and ill generate a map and report</h1>
@@ -18,9 +20,14 @@
    <form action="/search" method="POST">
         <input type="search" id="site-search" name="q" placeholder="Ask a question..." required />
         <button type="submit">Search</button>
+       <script>
+        document.getElementById("search-form").addEventListener("submit", function () {
+            document.getElementById("loading-screen").style.display = "grid";
+        });
+    </script>
        
     </form>
 
-
 </body>
+
 </html>

@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_1e32eb151373947a580b804850aee956 {
+                #map_e7abbd3411f0acb61a9367759cb7eb85 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -304,7 +304,7 @@
                 Supy AI Response
             </strong>
             <p style="margin: 4px 0 0 0; font-size: 13.5px; line-height: 1.4;">
-                If you need an immediate place to sleep tonight, please reach out to one of the 24-hour emergency shelters listed above, such as the House of Mercy or Volunteers of America. Stay safe, and remember you can always call ahead to check bed availability!
+                If you need an immediate place to sleep tonight, please call ahead to these shelters if possible to check bed availability, or head directly to a 24-hour location like the House of Mercy or Volunteers of America. Stay safe!
             </p>
         </div>
 
@@ -331,19 +331,31 @@
                 <div><a href="tel:5852717670" style="color: #000000;">585-271-7670</a> — Youth &amp; Young Adults</div>
                 <div><a href="tel:5852227233" style="color: #000000;">585-222-SAFE (7233)</a> — Domestic Violence</div>
                 <div><a href="tel:5855463700" style="color: #000000;">585-546-3700</a> — Housing Council Hotline</div>
+                
+                <form action="/search" method="POST">
+                <input type="search" id="site-search" name="q" placeholder="Ask a question..." required />
+                <button type="submit">Search</button>
+                
+    </script>
+       
+    </form>
+                
+                
             </div>
         </div>
     </div>
     
     
-            <div class="folium-map" id="map_1e32eb151373947a580b804850aee956" ></div>
+    
+    
+            <div class="folium-map" id="map_e7abbd3411f0acb61a9367759cb7eb85" ></div>
         
 </body>
 <script>
     
     
-            var map_1e32eb151373947a580b804850aee956 = L.map(
-                "map_1e32eb151373947a580b804850aee956",
+            var map_e7abbd3411f0acb61a9367759cb7eb85 = L.map(
+                "map_e7abbd3411f0acb61a9367759cb7eb85",
                 {
                     center: [43.1566, -77.6088],
                     crs: L.CRS.EPSG3857,
@@ -360,7 +372,7 @@
 
         
     
-            var tile_layer_eec34c80ff59db05dd4c43a7d80bed37 = L.tileLayer(
+            var tile_layer_5f93797c0ffbeda55530fa8f2683eda9 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -377,17 +389,17 @@
             );
         
     
-            tile_layer_eec34c80ff59db05dd4c43a7d80bed37.addTo(map_1e32eb151373947a580b804850aee956);
+            tile_layer_5f93797c0ffbeda55530fa8f2683eda9.addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_03a2b954d180b6f3f10a121a17b211fb = L.marker(
+            var marker_e4cad3681ad6c9af0d5ef311f1959dc4 = L.marker(
                 [43.1553455, -77.615759],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_480e5e0b161046bdd4372d4079071245 = L.AwesomeMarkers.icon(
+            var icon_82e9ca95a261c1652a40331f30a8a33e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -398,24 +410,24 @@
             );
         
     
-        var popup_d1f4c88014ac96d9993f56d14596d29f = L.popup({
+        var popup_135b6294b40752bd80794495ea51195a = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_24da1e280e9c6d33bfabb6339a6bacd2 = $(`<div id="html_24da1e280e9c6d33bfabb6339a6bacd2" style="width: 100.0%; height: 100.0%;">           <b>Open Door Mission - Community Resource Center</b><br>           <i>Emergency Shelter</i><br>           20 N Plymouth Ave, Rochester<br>           <b>Hours:</b> 9am-5:00pm  Mon-Fri<br>           <a href="https://opendoormission.com/" target="_blank">Website</a>         </div>`)[0];
-                popup_d1f4c88014ac96d9993f56d14596d29f.setContent(html_24da1e280e9c6d33bfabb6339a6bacd2);
+                var html_df5524927dee9adc57f6dda64f56c0e2 = $(`<div id="html_df5524927dee9adc57f6dda64f56c0e2" style="width: 100.0%; height: 100.0%;">           <b>Open Door Mission - Community Resource Center</b><br>           <i>Emergency Shelter</i><br>           20 N Plymouth Ave, Rochester<br>           <b>Hours:</b> 9am-5:00pm  Mon-Fri<br>           <a href="https://opendoormission.com/" target="_blank">Website</a>         </div>`)[0];
+                popup_135b6294b40752bd80794495ea51195a.setContent(html_df5524927dee9adc57f6dda64f56c0e2);
             
         
 
-        marker_03a2b954d180b6f3f10a121a17b211fb.bindPopup(popup_d1f4c88014ac96d9993f56d14596d29f)
+        marker_e4cad3681ad6c9af0d5ef311f1959dc4.bindPopup(popup_135b6294b40752bd80794495ea51195a)
         ;
 
         
     
     
-            marker_03a2b954d180b6f3f10a121a17b211fb.bindTooltip(
+            marker_e4cad3681ad6c9af0d5ef311f1959dc4.bindTooltip(
                 `<div>
                      Open Door Mission - Community Resource Center
                  </div>`,
@@ -426,7 +438,7 @@
         
     
                 {
-                    const element = marker_03a2b954d180b6f3f10a121a17b211fb.getElement();
+                    const element = marker_e4cad3681ad6c9af0d5ef311f1959dc4.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -434,46 +446,46 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_03a2b954d180b6f3f10a121a17b211fb.setIcon(icon_480e5e0b161046bdd4372d4079071245);
+                marker_e4cad3681ad6c9af0d5ef311f1959dc4.setIcon(icon_82e9ca95a261c1652a40331f30a8a33e);
             
     
-            var circle_44a9d703f495adb63cbf1d25c5daa500 = L.circle(
+            var circle_8fe4389c8322a18ac5beeedae711d203 = L.circle(
                 [43.1553455, -77.615759],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_46fdebae8173918420bd8399681fb6a2 = L.popup({
+        var popup_2b985d281f69425fdec23b2e72cc70f0 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_46d3ba5dc10cef53b3cf9e8b458234d3 = $(`<div id="html_46d3ba5dc10cef53b3cf9e8b458234d3" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_46fdebae8173918420bd8399681fb6a2.setContent(html_46d3ba5dc10cef53b3cf9e8b458234d3);
+                var html_fc93bec9655f6f36940866cd7653cd2f = $(`<div id="html_fc93bec9655f6f36940866cd7653cd2f" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_2b985d281f69425fdec23b2e72cc70f0.setContent(html_fc93bec9655f6f36940866cd7653cd2f);
             
         
 
-        circle_44a9d703f495adb63cbf1d25c5daa500.bindPopup(popup_46fdebae8173918420bd8399681fb6a2)
+        circle_8fe4389c8322a18ac5beeedae711d203.bindPopup(popup_2b985d281f69425fdec23b2e72cc70f0)
         ;
 
         
     
     
-            var poly_line_a93bfcd091fbd998328f8d71341a39fd = L.polyline(
+            var poly_line_5ce4d1f16d52b1ff5c781e7a43c8f35a = L.polyline(
                 [[43.1566, -77.6088], [43.1553455, -77.615759]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_639e08a3cb665ab5b236f182b6d6e46d = L.marker(
+            var marker_7da22fd92f29bb8feb786546e473080f = L.marker(
                 [43.1741878, -77.6077846],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_3940f4e99e0aa2eb7596911359670705 = L.AwesomeMarkers.icon(
+            var icon_a2e4f58c133651bd4c55ea1a66378106 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -484,24 +496,24 @@
             );
         
     
-        var popup_8cafcf8387f61ec455b372f75f0beb9d = L.popup({
+        var popup_f4ea7be96e44d9bf7e3a78302af6984e = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_17d3871c5089d121fce0f8e82b32328a = $(`<div id="html_17d3871c5089d121fce0f8e82b32328a" style="width: 100.0%; height: 100.0%;">           <b>Homeless & Housing</b><br>           <i>Emergency Shelter</i><br>           547 Joseph Avenue, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf" target="_blank">Website</a>         </div>`)[0];
-                popup_8cafcf8387f61ec455b372f75f0beb9d.setContent(html_17d3871c5089d121fce0f8e82b32328a);
+                var html_a2f7e6415600cbe5293821acbcd48ed2 = $(`<div id="html_a2f7e6415600cbe5293821acbcd48ed2" style="width: 100.0%; height: 100.0%;">           <b>Homeless & Housing</b><br>           <i>Emergency Shelter</i><br>           547 Joseph Avenue, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf" target="_blank">Website</a>         </div>`)[0];
+                popup_f4ea7be96e44d9bf7e3a78302af6984e.setContent(html_a2f7e6415600cbe5293821acbcd48ed2);
             
         
 
-        marker_639e08a3cb665ab5b236f182b6d6e46d.bindPopup(popup_8cafcf8387f61ec455b372f75f0beb9d)
+        marker_7da22fd92f29bb8feb786546e473080f.bindPopup(popup_f4ea7be96e44d9bf7e3a78302af6984e)
         ;
 
         
     
     
-            marker_639e08a3cb665ab5b236f182b6d6e46d.bindTooltip(
+            marker_7da22fd92f29bb8feb786546e473080f.bindTooltip(
                 `<div>
                      Homeless & Housing
                  </div>`,
@@ -512,7 +524,7 @@
         
     
                 {
-                    const element = marker_639e08a3cb665ab5b236f182b6d6e46d.getElement();
+                    const element = marker_7da22fd92f29bb8feb786546e473080f.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -520,46 +532,46 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_639e08a3cb665ab5b236f182b6d6e46d.setIcon(icon_3940f4e99e0aa2eb7596911359670705);
+                marker_7da22fd92f29bb8feb786546e473080f.setIcon(icon_a2e4f58c133651bd4c55ea1a66378106);
             
     
-            var circle_2b01ef00e7b42d0aa0bab445f690d65c = L.circle(
+            var circle_46b8fb79d149febbd46713bf66104950 = L.circle(
                 [43.1741878, -77.6077846],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_41b5af50f0c20654e17e2b42c431612a = L.popup({
+        var popup_a546650ddee8e347d45c9e72b859b140 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_cea5f540fa11df39a3be84c8a5a8f540 = $(`<div id="html_cea5f540fa11df39a3be84c8a5a8f540" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_41b5af50f0c20654e17e2b42c431612a.setContent(html_cea5f540fa11df39a3be84c8a5a8f540);
+                var html_7b9a62b82b9c5dacb201847937e8009b = $(`<div id="html_7b9a62b82b9c5dacb201847937e8009b" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_a546650ddee8e347d45c9e72b859b140.setContent(html_7b9a62b82b9c5dacb201847937e8009b);
             
         
 
-        circle_2b01ef00e7b42d0aa0bab445f690d65c.bindPopup(popup_41b5af50f0c20654e17e2b42c431612a)
+        circle_46b8fb79d149febbd46713bf66104950.bindPopup(popup_a546650ddee8e347d45c9e72b859b140)
         ;
 
         
     
     
-            var poly_line_51fd2c2b0075de70ab6f5eee2be6f732 = L.polyline(
+            var poly_line_97434f2eddd75c3e6fbe12d935c06b0a = L.polyline(
                 [[43.1566, -77.6088], [43.1741878, -77.6077846]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_38f1fffc9edee8eeacbe18995224fbb3 = L.marker(
+            var marker_fdebdca7be2e53f113758b86269fec68 = L.marker(
                 [43.1644033, -77.6059818],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_89986720e7540e6455b9339c06a9c800 = L.AwesomeMarkers.icon(
+            var icon_66aa70abeaeff58974b03876566144fa = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -570,24 +582,24 @@
             );
         
     
-        var popup_e5c137ecbb4c5e3e7122a9158f27029f = L.popup({
+        var popup_610df010c1df446cc7769081681519da = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_0e348b0c61a2b9eea6a9a3d4f66fa2f3 = $(`<div id="html_0e348b0c61a2b9eea6a9a3d4f66fa2f3" style="width: 100.0%; height: 100.0%;">           <b>House of Mercy</b><br>           <i>Emergency Shelter</i><br>           285 Ormond Street, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://houseofmercyrochester.org/" target="_blank">Website</a>         </div>`)[0];
-                popup_e5c137ecbb4c5e3e7122a9158f27029f.setContent(html_0e348b0c61a2b9eea6a9a3d4f66fa2f3);
+                var html_72103f4edf68dcd0d37a0baa7e09b8b4 = $(`<div id="html_72103f4edf68dcd0d37a0baa7e09b8b4" style="width: 100.0%; height: 100.0%;">           <b>House of Mercy</b><br>           <i>Emergency Shelter</i><br>           285 Ormond Street, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://houseofmercyrochester.org/" target="_blank">Website</a>         </div>`)[0];
+                popup_610df010c1df446cc7769081681519da.setContent(html_72103f4edf68dcd0d37a0baa7e09b8b4);
             
         
 
-        marker_38f1fffc9edee8eeacbe18995224fbb3.bindPopup(popup_e5c137ecbb4c5e3e7122a9158f27029f)
+        marker_fdebdca7be2e53f113758b86269fec68.bindPopup(popup_610df010c1df446cc7769081681519da)
         ;
 
         
     
     
-            marker_38f1fffc9edee8eeacbe18995224fbb3.bindTooltip(
+            marker_fdebdca7be2e53f113758b86269fec68.bindTooltip(
                 `<div>
                      House of Mercy
                  </div>`,
@@ -598,7 +610,7 @@
         
     
                 {
-                    const element = marker_38f1fffc9edee8eeacbe18995224fbb3.getElement();
+                    const element = marker_fdebdca7be2e53f113758b86269fec68.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -606,46 +618,46 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_38f1fffc9edee8eeacbe18995224fbb3.setIcon(icon_89986720e7540e6455b9339c06a9c800);
+                marker_fdebdca7be2e53f113758b86269fec68.setIcon(icon_66aa70abeaeff58974b03876566144fa);
             
     
-            var circle_f7b1dc646f030ef190cba23312833575 = L.circle(
+            var circle_e66f8301a6d2adf1d72dc077d19a9b2e = L.circle(
                 [43.1644033, -77.6059818],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_2ff799e78ec96874142e701fe85ac686 = L.popup({
+        var popup_99b7c629a0508375b8b0fc204de26676 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_8a9a3250bab4c1fa539a0b64926e1bfa = $(`<div id="html_8a9a3250bab4c1fa539a0b64926e1bfa" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_2ff799e78ec96874142e701fe85ac686.setContent(html_8a9a3250bab4c1fa539a0b64926e1bfa);
+                var html_fbfe509abb3c0ae5e2e5831739281b35 = $(`<div id="html_fbfe509abb3c0ae5e2e5831739281b35" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_99b7c629a0508375b8b0fc204de26676.setContent(html_fbfe509abb3c0ae5e2e5831739281b35);
             
         
 
-        circle_f7b1dc646f030ef190cba23312833575.bindPopup(popup_2ff799e78ec96874142e701fe85ac686)
+        circle_e66f8301a6d2adf1d72dc077d19a9b2e.bindPopup(popup_99b7c629a0508375b8b0fc204de26676)
         ;
 
         
     
     
-            var poly_line_04f9cb11a8dd053c82160970ef112d0e = L.polyline(
+            var poly_line_8c30cbb787e8ea2064c228cc3971c145 = L.polyline(
                 [[43.1566, -77.6088], [43.1644033, -77.6059818]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_c7a506c58808b4853561f0985f665e36 = L.marker(
+            var marker_e8524ef1c7ada657d3f349e47076756a = L.marker(
                 [43.1645612, -77.6084164],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_f174a0004ea365e9392b4ad2645adab8 = L.AwesomeMarkers.icon(
+            var icon_41d8f3aac75998d6dd71b31c90c37632 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -656,24 +668,24 @@
             );
         
     
-        var popup_99b9fdaa67a8d451527a7916ce8a0629 = L.popup({
+        var popup_6f6c05652c8f008e8db70119971773a6 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_05d8e841fec29f46398c27ae73263c36 = $(`<div id="html_05d8e841fec29f46398c27ae73263c36" style="width: 100.0%; height: 100.0%;">           <b>Volunteers of America - Homeless Shelter</b><br>           <i>Emergency Shelter</i><br>           175 Ward Street, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://www.voaupny.org/" target="_blank">Website</a>         </div>`)[0];
-                popup_99b9fdaa67a8d451527a7916ce8a0629.setContent(html_05d8e841fec29f46398c27ae73263c36);
+                var html_80cbc6cf1c1dfcc4efad05244ebf2649 = $(`<div id="html_80cbc6cf1c1dfcc4efad05244ebf2649" style="width: 100.0%; height: 100.0%;">           <b>Volunteers of America - Homeless Shelter</b><br>           <i>Emergency Shelter</i><br>           175 Ward Street, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://www.voaupny.org/" target="_blank">Website</a>         </div>`)[0];
+                popup_6f6c05652c8f008e8db70119971773a6.setContent(html_80cbc6cf1c1dfcc4efad05244ebf2649);
             
         
 
-        marker_c7a506c58808b4853561f0985f665e36.bindPopup(popup_99b9fdaa67a8d451527a7916ce8a0629)
+        marker_e8524ef1c7ada657d3f349e47076756a.bindPopup(popup_6f6c05652c8f008e8db70119971773a6)
         ;
 
         
     
     
-            marker_c7a506c58808b4853561f0985f665e36.bindTooltip(
+            marker_e8524ef1c7ada657d3f349e47076756a.bindTooltip(
                 `<div>
                      Volunteers of America - Homeless Shelter
                  </div>`,
@@ -684,7 +696,7 @@
         
     
                 {
-                    const element = marker_c7a506c58808b4853561f0985f665e36.getElement();
+                    const element = marker_e8524ef1c7ada657d3f349e47076756a.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -692,46 +704,46 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c7a506c58808b4853561f0985f665e36.setIcon(icon_f174a0004ea365e9392b4ad2645adab8);
+                marker_e8524ef1c7ada657d3f349e47076756a.setIcon(icon_41d8f3aac75998d6dd71b31c90c37632);
             
     
-            var circle_f52b2b654b44363abac9825845f95030 = L.circle(
+            var circle_45215478a91771eb40dc7fdf38f255c0 = L.circle(
                 [43.1645612, -77.6084164],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_e1c7bd63b63eac95515c294bd1f41bd0 = L.popup({
+        var popup_3bdaffbd5be3836f0b2ff0cf4bdb257a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7607903c53abb0aae395f12232d49309 = $(`<div id="html_7607903c53abb0aae395f12232d49309" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_e1c7bd63b63eac95515c294bd1f41bd0.setContent(html_7607903c53abb0aae395f12232d49309);
+                var html_a63f7ba40f8e470f8e69207c446aa0d1 = $(`<div id="html_a63f7ba40f8e470f8e69207c446aa0d1" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_3bdaffbd5be3836f0b2ff0cf4bdb257a.setContent(html_a63f7ba40f8e470f8e69207c446aa0d1);
             
         
 
-        circle_f52b2b654b44363abac9825845f95030.bindPopup(popup_e1c7bd63b63eac95515c294bd1f41bd0)
+        circle_45215478a91771eb40dc7fdf38f255c0.bindPopup(popup_3bdaffbd5be3836f0b2ff0cf4bdb257a)
         ;
 
         
     
     
-            var poly_line_099fd13b71d5c0f3674e51c43c950da0 = L.polyline(
+            var poly_line_f90c1b146ce3316301d657644f920a94 = L.polyline(
                 [[43.1566, -77.6088], [43.1645612, -77.6084164]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_9f1c7e6158c1fbc422c16cdcca7efba2 = L.marker(
+            var marker_9bc3afeb47514879e3f35e795bae1ddb = L.marker(
                 [43.1138867, -77.6399564],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_4b1cca2aa96cdc0b632b1b345bf41df0 = L.AwesomeMarkers.icon(
+            var icon_b1cf2077fbeeace6e129cb5aa27fbf08 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -742,24 +754,24 @@
             );
         
     
-        var popup_60085edf15a36dfa7ef9b0cbd6788745 = L.popup({
+        var popup_751968e787ca01ec4ffefa7344f7125d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_e3723bcef33035d354f1d2638a31911d = $(`<div id="html_e3723bcef33035d354f1d2638a31911d" style="width: 100.0%; height: 100.0%;">           <b>Hearts for the Homeless</b><br>           <i>Emergency Shelter</i><br>           4255 East River Road, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf" target="_blank">Website</a>         </div>`)[0];
-                popup_60085edf15a36dfa7ef9b0cbd6788745.setContent(html_e3723bcef33035d354f1d2638a31911d);
+                var html_04747930f67c19930b6ab69452821ba7 = $(`<div id="html_04747930f67c19930b6ab69452821ba7" style="width: 100.0%; height: 100.0%;">           <b>Hearts for the Homeless</b><br>           <i>Emergency Shelter</i><br>           4255 East River Road, Rochester<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf" target="_blank">Website</a>         </div>`)[0];
+                popup_751968e787ca01ec4ffefa7344f7125d.setContent(html_04747930f67c19930b6ab69452821ba7);
             
         
 
-        marker_9f1c7e6158c1fbc422c16cdcca7efba2.bindPopup(popup_60085edf15a36dfa7ef9b0cbd6788745)
+        marker_9bc3afeb47514879e3f35e795bae1ddb.bindPopup(popup_751968e787ca01ec4ffefa7344f7125d)
         ;
 
         
     
     
-            marker_9f1c7e6158c1fbc422c16cdcca7efba2.bindTooltip(
+            marker_9bc3afeb47514879e3f35e795bae1ddb.bindTooltip(
                 `<div>
                      Hearts for the Homeless
                  </div>`,
@@ -770,7 +782,7 @@
         
     
                 {
-                    const element = marker_9f1c7e6158c1fbc422c16cdcca7efba2.getElement();
+                    const element = marker_9bc3afeb47514879e3f35e795bae1ddb.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -778,46 +790,46 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_9f1c7e6158c1fbc422c16cdcca7efba2.setIcon(icon_4b1cca2aa96cdc0b632b1b345bf41df0);
+                marker_9bc3afeb47514879e3f35e795bae1ddb.setIcon(icon_b1cf2077fbeeace6e129cb5aa27fbf08);
             
     
-            var circle_1180bd883e3f13902174c112f9472bc5 = L.circle(
+            var circle_c26fea429ccf80d710015b81f7b3faf7 = L.circle(
                 [43.1138867, -77.6399564],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_b2865bbbfc914304ea57b19dfbb164fe = L.popup({
+        var popup_b4f781e082d2a7bd22a74c44eda22389 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_2232f9ef49344aac356ff9cfa7f64a06 = $(`<div id="html_2232f9ef49344aac356ff9cfa7f64a06" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_b2865bbbfc914304ea57b19dfbb164fe.setContent(html_2232f9ef49344aac356ff9cfa7f64a06);
+                var html_90be1180d14e57c88f1eb3ef01364f30 = $(`<div id="html_90be1180d14e57c88f1eb3ef01364f30" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_b4f781e082d2a7bd22a74c44eda22389.setContent(html_90be1180d14e57c88f1eb3ef01364f30);
             
         
 
-        circle_1180bd883e3f13902174c112f9472bc5.bindPopup(popup_b2865bbbfc914304ea57b19dfbb164fe)
+        circle_c26fea429ccf80d710015b81f7b3faf7.bindPopup(popup_b4f781e082d2a7bd22a74c44eda22389)
         ;
 
         
     
     
-            var poly_line_b35abf41b61fbce9fe7d99611d8ced5d = L.polyline(
+            var poly_line_e604dd5412d7be1456d1a578c9ea254c = L.polyline(
                 [[43.1566, -77.6088], [43.1138867, -77.6399564]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_e8fbdb5a5417d2577edc0805582330ac = L.marker(
+            var marker_cfc2f6f3b8853bb3cd7a69f4e11160ff = L.marker(
                 [43.18799, -77.80267],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_66d15e70e5984a064bc0fa209bde8091 = L.AwesomeMarkers.icon(
+            var icon_e733117018766936975f5ff2ed40278b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -828,24 +840,24 @@
             );
         
     
-        var popup_0a61183089483e362c85c3f3816eb980 = L.popup({
+        var popup_2b3f3b7f984ef92fbb07ddddc49e6f7d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_79ca4ee080810e36c34799e233475629 = $(`<div id="html_79ca4ee080810e36c34799e233475629" style="width: 100.0%; height: 100.0%;">           <b>Eagle Star Housing</b><br>           <i>Emergency Shelter</i><br>           277 S Union Street, Spencerport, NY, Spencerport<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://eaglestarhousing.com/" target="_blank">Website</a>         </div>`)[0];
-                popup_0a61183089483e362c85c3f3816eb980.setContent(html_79ca4ee080810e36c34799e233475629);
+                var html_a2e88a364ba7d7def22aee3f1dd9e2cc = $(`<div id="html_a2e88a364ba7d7def22aee3f1dd9e2cc" style="width: 100.0%; height: 100.0%;">           <b>Eagle Star Housing</b><br>           <i>Emergency Shelter</i><br>           277 S Union Street, Spencerport, NY, Spencerport<br>           <b>Hours:</b> 24 Hours<br>           <a href="https://eaglestarhousing.com/" target="_blank">Website</a>         </div>`)[0];
+                popup_2b3f3b7f984ef92fbb07ddddc49e6f7d.setContent(html_a2e88a364ba7d7def22aee3f1dd9e2cc);
             
         
 
-        marker_e8fbdb5a5417d2577edc0805582330ac.bindPopup(popup_0a61183089483e362c85c3f3816eb980)
+        marker_cfc2f6f3b8853bb3cd7a69f4e11160ff.bindPopup(popup_2b3f3b7f984ef92fbb07ddddc49e6f7d)
         ;
 
         
     
     
-            marker_e8fbdb5a5417d2577edc0805582330ac.bindTooltip(
+            marker_cfc2f6f3b8853bb3cd7a69f4e11160ff.bindTooltip(
                 `<div>
                      Eagle Star Housing
                  </div>`,
@@ -856,7 +868,7 @@
         
     
                 {
-                    const element = marker_e8fbdb5a5417d2577edc0805582330ac.getElement();
+                    const element = marker_cfc2f6f3b8853bb3cd7a69f4e11160ff.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -864,46 +876,46 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_e8fbdb5a5417d2577edc0805582330ac.setIcon(icon_66d15e70e5984a064bc0fa209bde8091);
+                marker_cfc2f6f3b8853bb3cd7a69f4e11160ff.setIcon(icon_e733117018766936975f5ff2ed40278b);
             
     
-            var circle_64fdaa0843138219468bd770580dc3a1 = L.circle(
+            var circle_a9c2cfaffc4693a98cd1f892d52ac26b = L.circle(
                 [43.18799, -77.80267],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_da1e8691d7e5f65b3fa9feec2d60ec00 = L.popup({
+        var popup_9ee89b23433f00dde30dbf0589fadc09 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_38c46142a403e233c90fd5dc8dd09e32 = $(`<div id="html_38c46142a403e233c90fd5dc8dd09e32" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_da1e8691d7e5f65b3fa9feec2d60ec00.setContent(html_38c46142a403e233c90fd5dc8dd09e32);
+                var html_ce84bb4013a10d3613b3a11a56e712c5 = $(`<div id="html_ce84bb4013a10d3613b3a11a56e712c5" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_9ee89b23433f00dde30dbf0589fadc09.setContent(html_ce84bb4013a10d3613b3a11a56e712c5);
             
         
 
-        circle_64fdaa0843138219468bd770580dc3a1.bindPopup(popup_da1e8691d7e5f65b3fa9feec2d60ec00)
+        circle_a9c2cfaffc4693a98cd1f892d52ac26b.bindPopup(popup_9ee89b23433f00dde30dbf0589fadc09)
         ;
 
         
     
     
-            var poly_line_92ea68ff0103adfc1059752bd202729c = L.polyline(
+            var poly_line_4c125926923524a67c120b1c461f0da2 = L.polyline(
                 [[43.1566, -77.6088], [43.18799, -77.80267]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var marker_f0a66bbb8eeff283cb8034b45e6daf4c = L.marker(
+            var marker_e2da48cb347a2467579f3be6578e4120 = L.marker(
                 [43.16549, -77.57943],
                 {
 }
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-            var icon_528cbe8192ad232fc9ed5b110ed1cdfd = L.AwesomeMarkers.icon(
+            var icon_0ee7efd65e3bd8dd015b9d40b52cc40f = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -914,24 +926,24 @@
             );
         
     
-        var popup_084b568249e6deffce997e00db41a3bf = L.popup({
+        var popup_25fe7048000dc82c6fa681f2d847c0f6 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_1fd48fcbee7aacc753e5eb94a1ad8a20 = $(`<div id="html_1fd48fcbee7aacc753e5eb94a1ad8a20" style="width: 100.0%; height: 100.0%;">           <b>Family Promise of Greater Rochester</b><br>           <i>Emergency Shelter</i><br>           142 Webster Ave, Rochester<br>           <b>Hours:</b> 9:00am-5:00pm Mon-Fri<br>           <a href="https://www.fpgroc.org/" target="_blank">Website</a>         </div>`)[0];
-                popup_084b568249e6deffce997e00db41a3bf.setContent(html_1fd48fcbee7aacc753e5eb94a1ad8a20);
+                var html_c22ea2486d069dcc68ebc6903c464ec0 = $(`<div id="html_c22ea2486d069dcc68ebc6903c464ec0" style="width: 100.0%; height: 100.0%;">           <b>Family Promise of Greater Rochester</b><br>           <i>Emergency Shelter</i><br>           142 Webster Ave, Rochester<br>           <b>Hours:</b> 9:00am-5:00pm Mon-Fri<br>           <a href="https://www.fpgroc.org/" target="_blank">Website</a>         </div>`)[0];
+                popup_25fe7048000dc82c6fa681f2d847c0f6.setContent(html_c22ea2486d069dcc68ebc6903c464ec0);
             
         
 
-        marker_f0a66bbb8eeff283cb8034b45e6daf4c.bindPopup(popup_084b568249e6deffce997e00db41a3bf)
+        marker_e2da48cb347a2467579f3be6578e4120.bindPopup(popup_25fe7048000dc82c6fa681f2d847c0f6)
         ;
 
         
     
     
-            marker_f0a66bbb8eeff283cb8034b45e6daf4c.bindTooltip(
+            marker_e2da48cb347a2467579f3be6578e4120.bindTooltip(
                 `<div>
                      Family Promise of Greater Rochester
                  </div>`,
@@ -942,7 +954,7 @@
         
     
                 {
-                    const element = marker_f0a66bbb8eeff283cb8034b45e6daf4c.getElement();
+                    const element = marker_e2da48cb347a2467579f3be6578e4120.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -950,36 +962,36 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_f0a66bbb8eeff283cb8034b45e6daf4c.setIcon(icon_528cbe8192ad232fc9ed5b110ed1cdfd);
+                marker_e2da48cb347a2467579f3be6578e4120.setIcon(icon_0ee7efd65e3bd8dd015b9d40b52cc40f);
             
     
-            var circle_14a38fba6597886f8a173c06839b038c = L.circle(
+            var circle_6bb25b986a7385a3cb4ef74de1eeabe3 = L.circle(
                 [43.16549, -77.57943],
                 {"bubblingMouseEvents": true, "color": "#e65100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e65100", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1500, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
     
-        var popup_abb432436187ec05fbffdad723c5df05 = L.popup({
+        var popup_cb672e492fbae779ed8cd75ab4680349 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_76551c8007e3379d95316155a404da5f = $(`<div id="html_76551c8007e3379d95316155a404da5f" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
-                popup_abb432436187ec05fbffdad723c5df05.setContent(html_76551c8007e3379d95316155a404da5f);
+                var html_471012e3b6c51f43be42e89a88042bf2 = $(`<div id="html_471012e3b6c51f43be42e89a88042bf2" style="width: 100.0%; height: 100.0%;">1.0 km radius</div>`)[0];
+                popup_cb672e492fbae779ed8cd75ab4680349.setContent(html_471012e3b6c51f43be42e89a88042bf2);
             
         
 
-        circle_14a38fba6597886f8a173c06839b038c.bindPopup(popup_abb432436187ec05fbffdad723c5df05)
+        circle_6bb25b986a7385a3cb4ef74de1eeabe3.bindPopup(popup_cb672e492fbae779ed8cd75ab4680349)
         ;
 
         
     
     
-            var poly_line_7685fd678ce29f76c37aa51f11677d57 = L.polyline(
+            var poly_line_5adfff74809f8504d196551592a267aa = L.polyline(
                 [[43.1566, -77.6088], [43.16549, -77.57943]],
                 {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#0284c7", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_1e32eb151373947a580b804850aee956);
+            ).addTo(map_e7abbd3411f0acb61a9367759cb7eb85);
         
 </script>
 </html>

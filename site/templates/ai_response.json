@@ -24,7 +24,7 @@
       "network": null,
       "town": "Rochester",
       "website": "https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf",
-      "description": "Offers around-the-clock emergency housing assistance and shelter resources."
+      "description": "Emergency shelter services available 24 hours a day on Joseph Avenue."
     },
     {
       "id": 6,
@@ -37,7 +37,7 @@
       "network": null,
       "town": "Rochester",
       "website": "https://houseofmercyrochester.org/",
-      "description": "A 24-hour emergency shelter offering a safe place to sleep and essential support services."
+      "description": "A 24-hour emergency shelter offering a safe place to sleep and supportive services."
     },
     {
       "id": 7,
@@ -50,7 +50,7 @@
       "network": null,
       "town": "Rochester",
       "website": "https://www.voaupny.org/",
-      "description": "Provides round-the-clock shelter and housing stabilization services."
+      "description": "Provides round-the-clock emergency shelter and housing assistance."
     },
     {
       "id": 9,
@@ -63,7 +63,7 @@
       "network": null,
       "town": "Rochester",
       "website": "https://roccitylibrary.org/wp-content/uploads/MONROE-COUNTY-AREA-FOOD-CUPBOARDS.pdf",
-      "description": "Open 24 hours to provide emergency shelter options in the Rochester area."
+      "description": "24-hour emergency shelter located near East River Road."
     },
     {
       "id": 51,
@@ -76,7 +76,7 @@
       "network": null,
       "town": "Spencerport",
       "website": "https://eaglestarhousing.com/",
-      "description": "Provides 24-hour emergency housing assistance just outside of Rochester."
+      "description": "Provides 24-hour emergency housing options just outside of Rochester in Spencerport."
     },
     {
       "id": 52,
@@ -92,5 +92,5 @@
       "description": "Offers shelter and support services geared toward families experiencing homelessness."
     }
   ],
-  "supy_message": "If you need an immediate place to sleep tonight, please reach out to one of the 24-hour emergency shelters listed above, such as the House of Mercy or Volunteers of America. Stay safe, and remember you can always call ahead to check bed availability!"
+  "supy_message": "If you need an immediate place to sleep tonight, please call ahead to these shelters if possible to check bed availability, or head directly to a 24-hour location like the House of Mercy or Volunteers of America. Stay safe!"
 }

@@ -106,13 +106,26 @@ def generate_map():
                 <div><a href="tel:5852717670" style="color: #000000;">585-271-7670</a> — Youth &amp; Young Adults</div>
                 <div><a href="tel:5852227233" style="color: #000000;">585-222-SAFE (7233)</a> — Domestic Violence</div>
                 <div><a href="tel:5855463700" style="color: #000000;">585-546-3700</a> — Housing Council Hotline</div>
+                
+                <form action="/search" method="POST">
+                <input type="search" id="site-search" name="q" placeholder="Ask a question..." required />
+                <button type="submit">Search</button>
+                
+    </script>
+       
+    </form>
+                
+                
             </div>
         </div>
     </div>
+    
+    
     """
 
     m.get_root().html.add_child(Element(bottom_bar_html))
 
     # 3. Save to an interactive HTML file
     m.save("templates/map.html")
+    return m.get_root().render()
 

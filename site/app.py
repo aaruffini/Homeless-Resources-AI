@@ -34,7 +34,7 @@ if __name__ == "__main__":
         if not user_input:
             return render_template(index.html)
         else:
-            render_template("loading.html")
+
             # read the supabase db
             db_response = (
                 supabase.table("Places")
@@ -57,9 +57,7 @@ if __name__ == "__main__":
             with open("templates/ai_response.json", "w", encoding="utf-8") as file:  # w to override, a to append
                 for i in response.text:
                     file.write(i)
-
-            generate_map()
-            return render_template("map.html")
+            return generate_map()
 
 
 
